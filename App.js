@@ -1,20 +1,8 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+//  import MiVersionActiva from './src/versionesApps/AppListaEstatica'
+// import MiVersionActiva from './src/versionesApps/AppListaDinamicaCR_D'
+import MiVersionActiva from './src/versionesApps/AppListaDinamicaCRUD'
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+  // Simplemente renderizas el componente que has importado arriba
+  return <MiVersionActiva />
+};
